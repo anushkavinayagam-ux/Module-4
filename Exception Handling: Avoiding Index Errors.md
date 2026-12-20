@@ -12,7 +12,17 @@ To write a Python program that handles an **IndexError** when trying to access a
 
 ## 🧾 Program
 Add code here
+```
+list1 = [10, 20, 30, 40, 50]
 
+try:
+    print(list1[5])
+
+except IndexError:
+    print("You're out of list range")
+```
 ## Output
+<img width="1152" height="235" alt="image" src="https://github.com/user-attachments/assets/d93226ba-6070-482a-baa1-e03912a5df44" />
 
 ## Result
+Thus, the Python program to handle an IndexError using the try-except block was successfully executed, and the custom error message was displayed.
